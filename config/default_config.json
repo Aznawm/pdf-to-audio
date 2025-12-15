@@ -1,0 +1,29 @@
+{
+  "audio": {
+    "rate": 150,
+    "volume": 1.0,
+    "voice_gender": "neutral",
+    "output_format": "mp3",
+    "output_dir": "output"
+  },
+  "text_processing": {
+    "remove_headers": true,
+    "remove_footers": true,
+    "fix_hyphenation": true,
+    "add_pauses": true
+  },
+  "pdf": {
+    "use_ocr": false,
+    "default_page_range": "all"
+  },
+  "ui": {
+    "theme": "light",
+    "show_text_preview": true,
+    "auto_save_progress": true
+  },
+  "general": {
+    "log_level": "INFO",
+    "recent_files_limit": 10,
+    "recent_files": []
+  }
+}
